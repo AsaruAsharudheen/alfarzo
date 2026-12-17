@@ -1,0 +1,34 @@
+# ALFARZO Project Tasks
+
+- `[x]` Configure Tailwind CSS & Global CSS (colors, Nunito font, base styles).
+- `[x]` Create Data Files
+  - `[x]` `data/products.ts`
+  - `[x]` `data/categories.ts`
+  - `[x]` `data/testimonials.ts`
+- `[x]` Build Shared UI Components
+  - `[x]` `WhatsAppButton.tsx`
+  - `[x]` `PageLoader.tsx`
+  - `[x]` `ScrollToTop.tsx` (not needed strictly with smooth scroll)
+  - `[x]` `CTASection.tsx`
+- `[x]` Build Layout & Navigation
+  - `[x]` `Navbar.tsx` & `MobileMenu.tsx` (unified)
+  - `[x]` `Footer.tsx`
+  - `[x]` `app/layout.tsx` configuration
+- `[x]` Build Homepage Sections
+  - `[x]` `Hero.tsx`
+  - `[x]` Trust/Feature Strip
+  - `[x]` `CategorySection.tsx`
+  - `[x]` `FeaturedProducts.tsx` & `ProductCard.tsx`
+  - `[x]` `KunafaFeature.tsx`
+  - `[x]` `GiftingSection.tsx` (incl. Birthday, Wedding, Festivals)
+  - `[x]` `WhyChooseUs.tsx`
+  - `[x]` `GalleryPreview.tsx`
+  - `[x]` `Testimonials.tsx`
+- `[x]` Build Pages
+  - `[x]` `app/page.tsx` (Assemble Homepage)
+  - `[x]` `app/products/page.tsx` (Product Grid, Search, Filters)
+  - `[x]` `app/products/[slug]/page.tsx` (PDP)
+  - `[x]` `app/categories/[slug]/page.tsx`
+  - `[x]` `app/gallery/page.tsx`
+  - `[x]` `app/about/page.tsx`
+  - `[x]` `app/contact/page.tsx`
